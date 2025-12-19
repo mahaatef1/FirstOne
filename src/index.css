@@ -1,0 +1,161 @@
+/* &==================> Global */
+body {
+    background-color: #1abc9c;
+}
+
+.navbar {
+    background-color: #2c3e50;
+    font-size: 16px;
+}
+
+.navbar-brand {
+    font-size: 32px;
+}
+
+.active {
+    background-color: #1abc9c;
+    border-radius: 10px;
+}
+
+.line {
+    width: 80px;
+    height: 4px;
+}
+
+/* &==========================> Footer */
+footer {
+    background-color: #2c3e50;
+}
+
+.Copyright {
+    background-color: #1a252f;
+}
+
+/* &==============================> Home & About */
+div.home {
+    min-height: 93vh;
+}
+
+img{
+    width: 300px;
+}
+.about {
+    min-height: 87vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.about h2 {
+    letter-spacing: 2px;
+}
+
+.about .line {
+    width: 80px;
+    height: 4px;
+    transition: 0.3s;
+}
+
+.about p {
+    font-size: 1.2rem;
+    line-height: 1.3;
+    color: #f0f0f0;
+}
+
+/* &==========================> Portfolio  */
+.portfolio {
+    min-height: 100vh;
+    padding-bottom: 80px;
+    background-color: #fff;
+}
+.portfolio h2{
+    color: #2c3e50;
+}
+.portfolio img {
+    width: 100%;
+}
+
+.layer {
+    background-color: transparent;
+    transition: 500ms;
+}
+
+.layer:hover {
+    background-color: #1abc9ce6;
+}
+
+.layer:hover i {
+    display: block !important;
+}
+
+.modal.d-block {
+    background-color: rgba(44, 62, 80, 0.9) !important;
+}
+
+.modal-content {
+    background-color: transparent;
+    border: none;
+}
+
+.modal-header {
+    border: none;
+    padding: 1rem 1rem 0 1rem;
+}
+
+.modal-body img {
+    width: 600px;
+    max-width: 100%;
+}
+
+/* &=====================>  Finaly Contact */
+.contact-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+}
+
+.contact-header {
+    text-align: center;
+    padding-top: 1rem;
+    color: #2c3e50;
+}
+
+.contact-header h2 {
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.contact-header-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-header-divider .line {
+    background-color: #2c3e50;
+    margin: 0 0.75rem;
+}
+
+.contact-header-divider i {
+    color: #2c3e50;
+}
+
+.contact-form {
+    width: 55%;
+    padding: 1rem;
+    margin: 0 auto;
+}
+
+.Btn {
+    background-color: #16a085;
+    color: #fff;
+    border: none;
+    padding: 8px;
+    border-radius: 10px;
+    margin-block: 10px;
+}
